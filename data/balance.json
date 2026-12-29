@@ -1,0 +1,50 @@
+{
+  "설명": "시간은 전부 틱이에요. 20틱이 1초예요. every, ticks, limit, gap을 고칠 때 주의해요.",
+  "fixed": [
+    {"type": "source_pellet", "cell": [0, 3], "dir": 0},
+    {"type": "source_wire", "cell": [0, 8], "dir": 0},
+    {"type": "gate", "cell": [19, 5], "dir": 0}
+  ],
+  "start_buildings": [
+    {"type": "molder", "cell": [7, 2], "dir": 0}
+  ],
+  "start_inventory": {"winder": 1, "assembler": 1, "tester": 1},
+  "sources": {
+    "source_pellet": {"kind": "pellet", "every": 20},
+    "source_wire": {"kind": "wire", "every": 40}
+  },
+  "machines": {
+    "molder": {"need": {"pellet": 2}, "make": "case", "ticks": 80},
+    "winder": {"need": {"wire": 1}, "make": "speaker", "ticks": 80},
+    "assembler": {"need": {"case": 1, "speaker": 1}, "make": "phone", "ticks": 160}
+  },
+  "buffer_batches": 2,
+  "taint_limit": 3,
+  "tainted_speed": 2,
+  "tester": {"ticks": 30, "talk_ticks": 60},
+  "voice_every": 8,
+  "shelf": 6,
+  "reverse": {"after_units": 40, "ticks_per_unit": 2},
+  "anomalies": {
+    "talk": {"in": "wire", "one_in": 10, "from_truck": 2, "opener": "speaker"},
+    "noshadow": {"in": "pellet", "one_in": 30, "from_truck": 3, "opener": "case"},
+    "reverse": {"in": "phone", "one_in": 12, "from_truck": 4}
+  },
+  "trucks": [
+    {"quota": 8, "limit": -1},
+    {"quota": 16, "limit": 3000},
+    {"quota": 24, "limit": 3000},
+    {"quota": 32, "limit": 3000},
+    {"quota": 40, "limit": 2400}
+  ],
+  "truck_gap": 600,
+  "rewards": [
+    {"items": {"assembler": 1, "splitter": 2, "filter": 1, "trash": 1}, "choices": 0},
+    {"items": {"filter": 1}, "choices": 1},
+    {"items": {"molder": 1, "winder": 1, "assembler": 1, "tester": 1, "splitter": 2, "filter": 1}, "choices": 0},
+    {"items": {}, "choices": 1},
+    {"items": {}, "choices": 0}
+  ],
+  "choice_types": ["molder", "winder", "assembler", "tester", "splitter", "filter", "trash"],
+  "tainted_ending_houses": 20
+}

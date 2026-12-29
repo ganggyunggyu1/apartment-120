@@ -1,0 +1,33 @@
+# 결과물과 도구 폴더
+node_modules/
+.venv*/
+venv/
+__pycache__/
+.godot/
+.build/
+.swiftpm/
+*.app/
+.DS_Store
+*.log
+*.pid
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.keystore
+# 영상, 압축, 모델 파일
+*.mov
+*.mkv
+*.cutree
+*.mbtree
+*.zip
+*.dmg
+*.gz
+*.bin
+*.pcm
+*.dic
+*.so
+*.dylib
+*.safetensors
+archive/

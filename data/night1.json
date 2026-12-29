@@ -1,0 +1,268 @@
+{
+ "설명": "시간은 전부 틱이에요. 20틱이 1초예요. every, ticks, limit, gap을 고칠 때 주의해요.",
+ "fixed": [
+  {
+   "type": "source_pellet",
+   "cell": [
+    0,
+    3
+   ],
+   "dir": 0
+  },
+  {
+   "type": "source_wire",
+   "cell": [
+    0,
+    8
+   ],
+   "dir": 0
+  },
+  {
+   "type": "gate",
+   "cell": [
+    19,
+    5
+   ],
+   "dir": 0
+  },
+  {
+   "type": "back_door",
+   "cell": [
+    19,
+    11
+   ],
+   "dir": 0
+  }
+ ],
+ "start_buildings": [
+  {
+   "type": "molder",
+   "cell": [
+    6,
+    2
+   ],
+   "dir": 0
+  }
+ ],
+ "start_inventory": {
+  "winder": 1,
+  "assembler": 1,
+  "tester": 1
+ },
+ "sources": {
+  "source_pellet": {
+   "kind": "pellet",
+   "every": 20
+  },
+  "source_wire": {
+   "kind": "wire",
+   "every": 40
+  }
+ },
+ "machines": {
+  "molder": {
+   "need": {
+    "pellet": 2
+   },
+   "make": "case",
+   "ticks": 80
+  },
+  "winder": {
+   "need": {
+    "wire": 1
+   },
+   "make": "speaker",
+   "ticks": 80
+  },
+  "assembler": {
+   "need": {
+    "case": 1,
+    "speaker": 1
+   },
+   "make": "phone",
+   "ticks": 160
+  }
+ },
+ "buffer_batches": 2,
+ "taint_limit": 3,
+ "tainted_speed": 2,
+ "tester": {
+  "ticks": 30,
+  "talk_ticks": 60,
+  "lesson_ticks": 240,
+  "lesson_gap": 400,
+  "lessons": 3
+ },
+ "voice_every": 8,
+ "shelf": 6,
+ "reverse": {
+  "after_units": 40,
+  "ticks_per_unit": 2
+ },
+ "anomalies": {
+  "talk": {
+   "in": "wire",
+   "one_in": 10,
+   "from_truck": 2,
+   "opener": "speaker",
+   "or_made": 20
+  },
+  "noshadow": {
+   "in": "pellet",
+   "one_in": 30,
+   "from_truck": 4,
+   "opener": "case",
+   "or_made": 80
+  },
+  "reverse": {
+   "in": "phone",
+   "one_in": 12,
+   "from_truck": 6,
+   "or_made": 200
+  },
+  "talk_pellet": {
+   "mask": "talk",
+   "in": "pellet",
+   "one_in": 20,
+   "from_truck": 8,
+   "opener": "case"
+  }
+ },
+ "trucks": [
+  {
+   "quota": 8,
+   "limit": -1
+  },
+  {
+   "quota": 16,
+   "limit": 3600
+  },
+  {
+   "quota": 24,
+   "limit": 3000
+  },
+  {
+   "quota": 32,
+   "limit": 3000
+  },
+  {
+   "quota": 40,
+   "limit": 3000,
+   "gap": 1800
+  },
+  {
+   "quota": 48,
+   "limit": 2400
+  },
+  {
+   "quota": 56,
+   "limit": 2400
+  },
+  {
+   "quota": 64,
+   "limit": 2400
+  },
+  {
+   "quota": 72,
+   "limit": 2400
+  }
+ ],
+ "truck_gap": 800,
+ "rewards": [
+  {
+   "items": {
+    "assembler": 1,
+    "filter": 1
+   },
+   "choices": 0
+  },
+  {
+   "items": {
+    "filter": 1
+   },
+   "choices": 0
+  },
+  {
+   "items": {
+    "molder": 1,
+    "winder": 1
+   },
+   "choices": 0
+  },
+  {
+   "items": {
+    "assembler": 1,
+    "filter": 1
+   },
+   "choices": 0
+  },
+  {
+   "items": {
+    "tester": 1
+   },
+   "choices": 1
+  },
+  {
+   "items": {
+    "filter": 1
+   },
+   "choices": 0
+  },
+  {
+   "items": {
+    "filter": 1
+   },
+   "choices": 1
+  },
+  {
+   "items": {},
+   "choices": 1
+  },
+  {
+   "items": {},
+   "choices": 0
+  }
+ ],
+ "choice_types": [
+  "molder",
+  "winder",
+  "assembler",
+  "tester",
+  "filter"
+ ],
+ "easy": {
+  "설명": "처음이에요. 트럭 번호마다 제한 시간(틱)을 이 값으로 바꿔요. overtime_limit은 야근 트럭이에요.",
+  "limits": {
+   "6": 3000,
+   "7": 3000,
+   "8": 3000,
+   "9": 3000
+  },
+  "overtime_limit": 3000
+ },
+ "overtime": {
+  "설명": "야근. 정상 납품 뒤에 이어서 해요. 첫 트럭은 quota대이고 하나 지날 때마다 step대씩 늘어요. first_gap은 첫 트럭까지의 틱이에요. 시작하면 start를 받고 구석에 물든 machine이 놓여요. reward는 트럭마다 받아요. 끝나는 수는 첫 밤과 같아요.",
+  "quota": 80,
+  "step": 8,
+  "limit": 2400,
+  "first_gap": 1800,
+  "machine": "assembler",
+  "start": {
+   "items": {
+    "tester": 1
+   },
+   "choices": 0
+  },
+  "reward": {
+   "items": {},
+   "choices": 1
+  }
+ },
+ "tainted_ending_houses": 60,
+ "short_ending_houses": 20,
+ "back_door": {
+  "from_truck": 3,
+  "price": 6,
+  "step": 4
+ }
+}

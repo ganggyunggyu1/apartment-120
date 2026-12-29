@@ -1,0 +1,219 @@
+{
+ "note": "목소리는 Qwen3-TTS(이 맥에서 오프라인) 합성 음성이에요. 만든 방법은 소리 작업 폴더의 출처.md 를 봐요.",
+ "speakers": {
+  "chief": "윤 반장",
+  "product": "인터폰",
+  "odd": "인터폰",
+  "ending": "윤 반장"
+ },
+ "lines": {
+  "chief_intro": {
+   "speaker": "chief",
+   "text": "윤 반장이에요. 알갱이 나오는 데부터 사출기까지 벨트 좀 이어 줘요."
+  },
+  "chief_first_ship": {
+   "speaker": "chief",
+   "text": "어, 한 대 실렸네. 그렇게 여덟 대 채우면 차 나가요."
+  },
+  "chief_first_full": {
+   "speaker": "chief",
+   "text": "차 나갔어요. 창밖에 불 켜지는 거 보이죠? 기계 더 내려 줄게요."
+  },
+  "chief_first_odd": {
+   "speaker": "chief",
+   "text": "방금 거 뭐라 그랬어요? 그거 집어서 한번 들어 봐요."
+  },
+  "chief_taught": {
+   "speaker": "chief",
+   "text": "됐네. 이제 그런 건 옆으로 빠져요."
+  },
+  "chief_need_more": {
+   "speaker": "chief",
+   "text": "이번 차는 스물네 대예요. 조립기 하나로는 빠듯하니까 더 놔요."
+  },
+  "chief_tainted": {
+   "speaker": "chief",
+   "text": "그 기계 왜 이렇게 빨라요? 잘됐네, 그냥 둬요."
+  },
+  "chief_scrapped": {
+   "speaker": "chief",
+   "text": "그 기계 버렸어요? 아깝네, 빨랐는데. 뭐, 알아서 해요."
+  },
+  "chief_timeout": {
+   "speaker": "chief",
+   "text": "시간 다 됐어요. 실은 것만 보낼게요. 다음 차는 맞춰 줘요."
+  },
+  "chief_last_truck": {
+   "speaker": "chief",
+   "text": "마지막 차예요. 일흔두 대. 이것만 채우고 퇴근합시다."
+  },
+  "product_who": {
+   "speaker": "product",
+   "text": "누구세요?"
+  },
+  "odd_time": {
+   "speaker": "odd",
+   "text": "지금 몇 시예요?"
+  },
+  "odd_chief": {
+   "speaker": "odd",
+   "text": "거기 반장님 있어요?"
+  },
+  "odd_still": {
+   "speaker": "odd",
+   "text": "저 아직 안 나갔어요."
+  },
+  "ending_clean": {
+   "speaker": "ending",
+   "text": "수고했어요. 늦었는데 얼른 들어가요. 문단속은 내가 할게."
+  },
+  "ending_tainted": {
+   "speaker": "ending",
+   "text": "나 집에 왔는데, 공장에서 전화가 왔어요. 아직 거기 있어요?"
+  },
+  "chief_first_belt": {
+   "speaker": "chief",
+   "text": "알갱이 잘 굴러가네. 됐어요."
+  },
+  "chief_winder": {
+   "speaker": "chief",
+   "text": "권선기는 구리선 쪽에 붙여요."
+  },
+  "chief_assembler": {
+   "speaker": "chief",
+   "text": "조립기는 케이스랑 스피커, 둘 다 들어가야 돌아요."
+  },
+  "chief_tester": {
+   "speaker": "chief",
+   "text": "시험대에서 벨 안 울려 본 건 못 내보내요."
+  },
+  "chief_filter": {
+   "speaker": "chief",
+   "text": "판별기는 한 번 가르쳐 줘야 알아들어요."
+  },
+  "chief_undo": {
+   "speaker": "chief",
+   "text": "다시 놓으려고요? 천천히 해요."
+  },
+  "chief_scrap_good": {
+   "speaker": "chief",
+   "text": "멀쩡한 걸 왜 버려요, 아깝게."
+  },
+  "chief_discard": {
+   "speaker": "chief",
+   "text": "찜찜하면 버리는 게 나아요."
+  },
+  "chief_gauge": {
+   "speaker": "chief",
+   "text": "그 기계 눈금 올라간 거 봤어요? 뭐가 자꾸 들어가는 거예요."
+  },
+  "chief_blocked": {
+   "speaker": "chief",
+   "text": "거기 막혔어요. 앞에 벨트 한번 봐요."
+  },
+  "chief_second_full": {
+   "speaker": "chief",
+   "text": "불이 또 켜졌네. 오늘 손이 빠른데요?"
+  },
+  "chief_wait_ramen": {
+   "speaker": "chief",
+   "text": "밥은 먹고 왔어요? 난 아까 라면 끓여 먹었어요."
+  },
+  "chief_wait_back": {
+   "speaker": "chief",
+   "text": "아이고, 허리야. 나 좀 앉아 있을게, 하던 거 해요."
+  },
+  "chief_wait_light": {
+   "speaker": "chief",
+   "text": "여기 형광등은 갈아 달라 해도 안 갈아 줘."
+  },
+  "chief_wait_truck": {
+   "speaker": "chief",
+   "text": "급할 거 없어요. 차는 내가 붙잡아 볼게."
+  },
+  "chief_reverse": {
+   "speaker": "chief",
+   "text": "어, 저거 왜 거꾸로 가요? 벨트 반대로 놨어요?"
+  },
+  "chief_noshadow": {
+   "speaker": "chief",
+   "text": "숫자가 하나 모자라요. 분명히 실었는데, 이상하네."
+  },
+  "product_wait": {
+   "speaker": "product",
+   "text": "네, 잠시만요."
+  },
+  "odd_floor": {
+   "speaker": "odd",
+   "text": "오늘은 몇 층이에요?"
+  },
+  "odd_heard": {
+   "speaker": "odd",
+   "text": "방금 반장님 목소리, 저도 들었어요."
+  },
+  "odd_meal": {
+   "speaker": "odd",
+   "text": "밥은 먹고 왔어요?"
+  },
+  "odd_door": {
+   "speaker": "odd",
+   "text": "문 열어 놨어요. 천천히 오세요."
+  },
+  "chief_back_open": {
+   "speaker": "chief",
+   "text": "뒷문에 빈 상자 있죠? 이상한 건 거기 넣어 둬요. 알아서 가져가요."
+  },
+  "chief_block_full": {
+   "speaker": "chief",
+   "text": "101동 다 켜졌네. 한숨 돌려요, 다음 차 좀 늦어요."
+  },
+  "chief_block_empty": {
+   "speaker": "chief",
+   "text": "101동은 몇 집 비었네. 다음 차 좀 늦으니까 그동안 손봐요."
+  },
+  "chief_short": {
+   "speaker": "chief",
+   "text": "이대로면 다 못 실어요. 어디서 밀리는지 한번 봐요."
+  },
+  "chief_sixth": {
+   "speaker": "chief",
+   "text": "마흔여덟 대래요. 이 밤에 누가 이렇게 급하대."
+  },
+  "chief_dawn": {
+   "speaker": "chief",
+   "text": "창밖 좀 봐요. 벌써 훤해지려고 하네."
+  },
+  "chief_pellet_talk": {
+   "speaker": "chief",
+   "text": "이번엔 알갱이에서도 말소리가 나네. 그쪽에도 판별기 하나 놔 봐요."
+  },
+  "ending_short": {
+   "speaker": "ending",
+   "text": "수고했어요. 빈집이 좀 남았네. 그건 내일 얘기하고, 얼른 들어가요."
+  },
+  "chief_overtime": {
+   "speaker": "chief",
+   "text": "트럭이 더 온대요. 어차피 늦은 거, 조금만 더 합시다."
+  },
+  "chief_corner": {
+   "speaker": "chief",
+   "text": "구석에 저 조립기, 누가 갖다 놨어요? 난 시킨 적 없는데."
+  },
+  "chief_over_second": {
+   "speaker": "chief",
+   "text": "또 왔네. 이번엔 여든여덟 대래요."
+  },
+  "chief_over_late": {
+   "speaker": "chief",
+   "text": "언제 끝날지 나도 몰라요. 차가 계속 와요."
+  },
+  "ending_over_short": {
+   "speaker": "ending",
+   "text": "빈집이 너무 많대요. 오늘은 여기까지 하고 들어가요."
+  },
+  "ending_over_tainted": {
+   "speaker": "ending",
+   "text": "관리실에서 전화가 계속 와요. 집집마다 인터폰이 말을 한대요."
+  }
+ }
+}
