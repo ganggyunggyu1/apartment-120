@@ -23,7 +23,7 @@ if [[ ! -x "$godot" ]]; then
   exit 1
 fi
 if [[ ! -f "$project/project.godot" ]]; then
-  osascript -e 'display alert "게임 폴더 없음" message "120세대.app을 interphone-120 폴더에 넣고 다시 실행하세요."'
+  osascript -e 'display alert "게임 폴더 없음" message "120세대.app을 apartment-120 폴더에 넣고 다시 실행하세요."'
   exit 1
 fi
 have="$("$godot" --version 2>/dev/null)"
@@ -36,7 +36,7 @@ done_mark="$project/.godot/app_ready"
 if [[ ! -f "$done_mark" || "$(<"$done_mark")" != "$have" || -n "$(find "$project/assets" -type f -newer "$done_mark" -print -quit)" ]]; then
   osascript -e 'display notification "첫 실행을 준비하고 있어요. 1분쯤 걸려요." with title "120세대"'
   rm -f "$done_mark"
-  log="${TMPDIR:-/tmp}/interphone120-import.log"
+  log="${TMPDIR:-/tmp}/apartment120-import.log"
   "$godot" --headless --path "$project" --import >"$log" 2>&1
   result=$?
   want=$(find "$project/assets" -name '*.import' | wc -l)
@@ -109,7 +109,7 @@ def main():
     run.chmod(0o755)
     pack_icon(APP / "Contents/Resources/app.icns")
     (APP / "Contents/Info.plist").write_bytes(plistlib.dumps({
-        "CFBundleName": "120세대", "CFBundleDisplayName": "120세대", "CFBundleIdentifier": "local.interphone120",
+        "CFBundleName": "120세대", "CFBundleDisplayName": "120세대", "CFBundleIdentifier": "local.apartment120",
         "CFBundleExecutable": "run", "CFBundleIconFile": "app", "CFBundlePackageType": "APPL",
         "CFBundleShortVersionString": "0.2.0", "CFBundleVersion": "2", "CFBundleDevelopmentRegion": "ko",
         "CFBundleInfoDictionaryVersion": "6.0", "LSMinimumSystemVersion": "11.0", "NSHighResolutionCapable": True,

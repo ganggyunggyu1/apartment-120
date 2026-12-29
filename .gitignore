@@ -18,6 +18,7 @@ __pycache__/
 *.keystore
 # 영상, 압축, 모델 파일
 *.mov
+*.mp4
 *.mkv
 *.cutree
 *.mbtree
